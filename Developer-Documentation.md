@@ -14,6 +14,9 @@ the hub client it is used to get a scoped auth token. This token is send to the 
 scope = "audience:server:client_id:" + BuildConfig.HUB_CLIENT_ID
 ```
 
+###Debug Build
+If the Game on [Google Play Console](https://play.google.com/apps/publish/?dev_acc=05993357138435166363#PublishPlace:gt=429371117063) is not published, only the registered testers can use the Google+ login in the debug build.
+
 ## GDG-X Hub/Google Developers Groups API
 Event data are received from [developers.google.com](https://developers.google.com/groups)
 
