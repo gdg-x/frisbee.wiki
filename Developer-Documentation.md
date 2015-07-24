@@ -9,10 +9,20 @@ All secret API keys are stored in keys.xml
 Furthermore, you need to use a debug.keystore for signing that is whitelisted for Google Plus Sign-in. 
 
 ###hub_client_id
-the hub client it is used to get a scoped auth token. This token is send to the hub for GCM.
+The hub client it is used to get a scoped auth token. This token is send to the hub for GCM.
 ```
 scope = "audience:server:client_id:" + BuildConfig.HUB_CLIENT_ID
 ```
+###play_app_id
+The play app id is used for 
+* com.google.android.gms.games.APP_ID
+* com.google.android.gms.appstate.APP_ID
+
+###android_simple_api_access_key
+This key is used for Google maps (com.google.android.maps.v2.API_KEY) and to initialise the `YouTubePlayerSupportFragment`.
+
+###ip_simple_api_access_key
+This key is used to query the G+ API.
 
 ###Debug Build
 If the Game on [Google Play Console](https://play.google.com/apps/publish/?dev_acc=05993357138435166363#PublishPlace:gt=429371117063) is not published, only the registered testers can use the Google+ login in the debug build.
