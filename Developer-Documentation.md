@@ -1,10 +1,24 @@
 # Developer Documentation
 
-## Build System
+## Gradle
 The project is using the gradle build system.
 
+## Android Studio
+Check out project and import it to Android Studio. 
+
 ## Configuration
-All secret API keys are stored in keys.xml
+`local.properties` file is used for storing API keys since it is already ignored in the `.gitignore` file. 
+
+The file looks like:
+```
+sdk.dir=
+android_simple_api_access_key=
+ip_simple_api_access_key=
+android_backup_key=
+play_app_id=
+gcm_sender_id=
+hub_client_id=
+```
 
 Furthermore, you need to use the `settings/debug.keystore` for signing as it is whitelisted for Google Plus Sign-in.
 
@@ -47,6 +61,23 @@ The hub client it is used to get a scoped auth token. This token is send to the 
 scope = "audience:server:client_id:" + BuildConfig.HUB_CLIENT_ID
 ```
 If the key is missing push notifications are not delivered. This has to come from one of the GDG-X team members after you have signed and submitted the [CLA](https://github.com/gdg-x/frisbee/blob/develop/CONTRIBUTING.md#cla).
+
+###Checkstyle Integration
+
+This project enforces a checkstyle. The checkstyle configuration is available in `settings/checkstyle.xml` file. Please respect to the configuration. 
+
+**Note:** Because of the line ending difference between Unix systems and Windows, you may get checkstyle errors about line endings. If you do, please check this [help page](https://www.jetbrains.com/idea/help/handling-lf-and-crlf-line-endings.html).
+If you cannot resolve the issue, you can simply comment out the following line in the `checkstyle.xml` file.
+```
+<module name="NewlineAtEndOfFile" />
+```
+
+###Image Optimization
+
+Image optimization is encouraged for new images. You can use the [image_optim](https://github.com/toy/image_optim) tool to do it easily. Use the following command to install it.
+```
+gem install image_optim image_optim_pack
+```
 
 ###Debug Build
 If the Game on [Google Play Console](https://play.google.com/apps/publish/?dev_acc=05993357138435166363#PublishPlace:gt=429371117063) is not published, only the registered testers can use the Google+ login in the debug build.
