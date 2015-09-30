@@ -41,17 +41,17 @@ If the key is missing most content, like G+ profile images can't be loaded.
 
 In your Cloud Console API project, go to `APIs & auth` and `Credentials`. Then `Public API access->Create new key->Server Key`.
 
-###gcm_sender_id
+###gcm_sender_id (OPTIONAL)
 This id is the project id of the GDG[x] Hub.
 ```
 mGcm.register(BuildConfig.GCM_SENDER_ID)
 ```
 If the key is missing push notifications are not delivered. This will block the ability to log into the app unless you uncheck the GCM box when doing the initial sign in. Disabling GCM like this is recommended for most contributors.
 
-###android_backup_key
+###android_backup_key (OPTIONAL)
 This key is used for the backup key in the Android manifest `com.google.android.backup.api_key`. 
 
-If the key is missing backup after re-install is not working.
+If the key is missing, application backup after re-install will not work.
 
 You can register for the [Android Backup Service](http://developer.android.com/google/backup/signup.html) to get a key.
 
