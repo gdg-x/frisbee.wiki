@@ -88,5 +88,3 @@ Contact a GDG-X member in [Gitter](https://gitter.im/gdg-x/frisbee) to have your
 Event data are received from [developers.google.com](https://developers.google.com/groups).
 
 Tagged events are received from the [GDG-X Hub server](https://hub.gdgx.io/developers/api).
-
-All api calls are wrapped in a [ApiRequest](https://github.com/gdg-x/frisbee/blob/master/app/src/main/java/org/gdg/frisbee/android/api/ApiRequest.java).
