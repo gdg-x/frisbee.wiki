@@ -12,7 +12,9 @@ Check out project and import it to Android Studio.
 The file looks like:
 ```
 sdk.dir=
+android_simple_api_access_key_debug=
 android_simple_api_access_key=
+ip_simple_api_access_key_debug=
 ip_simple_api_access_key=
 android_backup_key=
 play_app_id=
