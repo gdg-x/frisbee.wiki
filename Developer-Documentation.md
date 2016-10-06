@@ -93,6 +93,13 @@ If the Game on [Google Play Console](https://play.google.com/apps/publish/?dev_a
 
 Contact a GDG-X member in [Gitter](https://gitter.im/gdg-x/frisbee) to have your email added to the list of registered Play Games testers for the app.
 
+###Build Cache (OPTIONAL)
+Speed up build times (including full builds, incremental builds, and instant run). Add the following line to `gradle.properties`:
+```
+android.enableBuildCache=true 
+```
+***Note:*** This is currently experimental as of Android Studio 2.2
+
 ## GDG-X Hub/Google Developers Groups API
 Event data are received from [developers.google.com](https://developers.google.com/groups).
 
