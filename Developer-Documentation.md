@@ -73,7 +73,7 @@ If the key is missing push notifications are not delivered. This has to come fro
 
 ###Checkstyle Integration
 
-This project enforces a checkstyle. The checkstyle configuration is available in `settings/checkstyle.xml` file. Please respect to the configuration. 
+This project enforces a checkstyle. The checkstyle configuration is available in `settings/checkstyle.xml` file. Please respect to the configuration. Additionally, you can install the CheckStyle-IDEA IntelliJ plugin for realtime scanning and set it to use the above configuration.
 
 **Note:** Because of the line ending difference between Unix systems and Windows, you may get checkstyle errors about line endings. If you do, please check this [help page](https://www.jetbrains.com/idea/help/handling-lf-and-crlf-line-endings.html).
 If you cannot resolve the issue, you can simply comment out the following line in the `checkstyle.xml` file.
