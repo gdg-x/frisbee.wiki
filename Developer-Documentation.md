@@ -29,7 +29,7 @@ gcm_sender_id=
 hub_client_id=
 ```
 
-Furthermore, you need to use the `settings/debug.keystore` for signing as it is whitelisted for Google Plus Sign-in.
+Furthermore, you need to use the `settings/debug.keystore` for signing as it is whitelisted for Google Plus Sign-in. This is used by default as defined in `settings/frisbee.gradle`.
 
 ###play_app_id
 The play app id is used in the Android manifest for 
